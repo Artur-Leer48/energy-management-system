@@ -1,7 +1,7 @@
 ﻿int currentPvPowerInWatts = 5000;
 
-int currentExportPowerInWatts = 2000;
+int currentGridPowerInWatts = 2000;
 
-var currentHouseholdConsumptionInWatts = currentPvPowerInWatts - currentExportPowerInWatts;
+var currentHouseholdConsumptionInWatts = currentPvPowerInWatts + currentGridPowerInWatts;
 
 Console.WriteLine($"Current household consumption: {currentHouseholdConsumptionInWatts} W");
